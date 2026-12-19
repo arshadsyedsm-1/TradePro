@@ -8,7 +8,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "YOUR_EXISTING_FIREBASE_API_KEY",
+  apiKey: "AIzaSyDgkWrFdEk8qZat9EQqy0lzOYmM8I6pjU4",
   authDomain: "tradepro-internship.firebaseapp.com",
   projectId: "tradepro-internship",
   storageBucket: "tradepro-internship.firebasestorage.app",
